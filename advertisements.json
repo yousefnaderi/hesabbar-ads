@@ -7,6 +7,14 @@
       "description": "محل تبلیغات شما اینجا هست",
       "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/baner.jpg",
       "link": ""
+    },
+    {
+      "id": "f1877efd-59dd-4f61-a189-c635c5250b20",
+      "active": true,
+      "title": "بازار",
+      "description": "جهت دانلود حساب بار به بازار بروید",
+      "link": "",
+      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/9c68040d-603a-484d-a32f-634f9478b901.jpg"
     }
   ]
 }
