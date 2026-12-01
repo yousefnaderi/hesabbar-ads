@@ -10,11 +10,19 @@
     },
     {
       "id": "f1877efd-59dd-4f61-a189-c635c5250b20",
-      "active": false,
+      "active": true,
       "title": "بازار",
       "description": "جهت دانلود حساب بار به بازار بروید",
       "link": "",
       "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/9c68040d-603a-484d-a32f-634f9478b901.jpg"
+    },
+    {
+      "id": "5f011661-4ed9-4961-91a0-66f4958e3991",
+      "active": true,
+      "title": "مایکت",
+      "description": "جهت دانلود حساب بار به مایکت مراجعه کنید",
+      "link": "",
+      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/4348d8bf-ae52-47bb-90bc-3fed3c1c41e4.jpg"
     }
   ]
 }
