@@ -23,6 +23,14 @@
       "description": "جهت دانلود حساب بار به مایکت مراجعه کنید",
       "link": "https://cafebazaar.ir/app/?id=com.example.daftarbar&ref=share",
       "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/8c5c37f5-41b5-4912-a1e2-f657394f66bb.jpg"
+    },
+    {
+      "id": "dd506b10-4b1b-417f-a746-dd8cf9b49b04",
+      "active": true,
+      "title": "حساب بار",
+      "description": "مارو به دوستان خود معرفی کنید😉",
+      "link": "",
+      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/f81d925f-55d1-43e7-b784-c862634d5703.jpg"
     }
   ]
 }
