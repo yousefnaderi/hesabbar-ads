@@ -14,7 +14,8 @@
       "title": "مایکت",
       "description": "جهت دانلود حساب بار به مایکت مراجعه کنید",
       "link": "https://myket.ir/app/com.example.daftarbar",
-      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/4348d8bf-ae52-47bb-90bc-3fed3c1c41e4.jpg"
+      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/4348d8bf-ae52-47bb-90bc-3fed3c1c41e4.jpg",
+      "expiresAt": 1796502599999
     },
     {
       "id": "ff4218d7-dbdc-48a6-80b3-e57f2ca8b6f8",
