@@ -23,7 +23,8 @@
       "title": "بازار",
       "description": "جهت دانلود حساب بار به مایکت مراجعه کنید",
       "link": "https://cafebazaar.ir/app/?id=com.example.daftarbar&ref=share",
-      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/8c5c37f5-41b5-4912-a1e2-f657394f66bb.jpg"
+      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/8c5c37f5-41b5-4912-a1e2-f657394f66bb.jpg",
+      "expiresAt": 1796502599999
     },
     {
       "id": "dd506b10-4b1b-417f-a746-dd8cf9b49b04",
