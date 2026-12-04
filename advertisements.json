@@ -25,24 +25,6 @@
       "link": "https://cafebazaar.ir/app/?id=com.example.daftarbar&ref=share",
       "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/8c5c37f5-41b5-4912-a1e2-f657394f66bb.jpg",
       "expiresAt": 1796502599999
-    },
-    {
-      "id": "dd506b10-4b1b-417f-a746-dd8cf9b49b04",
-      "active": true,
-      "title": "حساب بار",
-      "description": "مارو به دوستان خود معرفی کنید😉",
-      "link": "",
-      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/f81d925f-55d1-43e7-b784-c862634d5703.jpg",
-      "expiresAt": 1796416199999
-    },
-    {
-      "id": "48995669-769c-4f34-93d8-66b8da41312b",
-      "title": "کانال ایتای گیف پلاس",
-      "description": "☝️😉",
-      "link": "",
-      "active": true,
-      "expiresAt": 1796416199999,
-      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/7c9f6152-097e-448d-a1e5-74ea04187b36.jpg"
     }
   ]
 }
