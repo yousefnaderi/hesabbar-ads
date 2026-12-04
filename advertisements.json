@@ -30,7 +30,8 @@
       "title": "حساب بار",
       "description": "مارو به دوستان خود معرفی کنید😉",
       "link": "",
-      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/f81d925f-55d1-43e7-b784-c862634d5703.jpg"
+      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/f81d925f-55d1-43e7-b784-c862634d5703.jpg",
+      "expiresAt": 1796416199999
     }
   ]
 }
