@@ -25,6 +25,15 @@
       "link": "https://cafebazaar.ir/app/?id=com.example.daftarbar&ref=share",
       "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/8c5c37f5-41b5-4912-a1e2-f657394f66bb.jpg",
       "expiresAt": null
+    },
+    {
+      "id": "0e8d082f-ac0d-43ba-b450-a8c7f9a67521",
+      "title": "کانال گیف پلاس",
+      "description": "این کانال در ایتا می باشد",
+      "link": "",
+      "active": true,
+      "expiresAt": 1796675399999,
+      "imageUrl": "https://raw.githubusercontent.com/yousefnaderi/hesabbar-ads/main/images/d781b6a5-81b6-42ff-aa6f-5482f69acc92.jpg"
     }
   ]
 }
